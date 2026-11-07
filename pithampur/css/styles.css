@@ -1,0 +1,552 @@
+/* ==============================================================================
+ * Resume Stylesheet – Clean, High-Readability 1-Page Layout
+ * ATS-Optimized for Pithampur Industrial Belt (Force Motors, Shilpa Pharma, etc.)
+ * ============================================================================== */
+
+:root {
+  --primary: #1e3a8a;          /* Deep Navy */
+  --primary-light: #2563eb;    /* Vibrant Royal Blue */
+  --primary-subtle: #eff6ff;   /* Soft Ice Blue */
+  --text-dark: #0f172a;        /* High-contrast slate */
+  --text-muted: #334155;       /* Slate subtext */
+  --text-light: #64748b;       /* Muted grey */
+  --border-color: #cbd5e1;     /* Border line */
+  --border-strong: #94a3b8;
+  --bg-page: #f1f5f9;
+  --sheet-bg: #ffffff;
+  
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 13.8px;
+  line-height: 1.45;
+  color: var(--text-dark);
+  background-color: var(--bg-page);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 40px;
+}
+
+/* ------------------------------------------------------------------------------
+ * Top Toolbar / Controls (Hidden in Print)
+ * ------------------------------------------------------------------------------ */
+.screen-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #0f172a;
+  color: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  padding: 10px 16px;
+}
+
+.toolbar-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.toolbar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+.toolbar-title .badge {
+  background: #10b981;
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.track-selector {
+  display: flex;
+  background: #1e293b;
+  padding: 3px;
+  border-radius: 6px;
+  gap: 3px;
+}
+
+.track-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  font-family: inherit;
+}
+
+.track-btn:hover {
+  color: #ffffff;
+}
+
+.track-btn.active {
+  background: var(--primary-light);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-print {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #10b981;
+  color: white;
+  border: none;
+  font-weight: 600;
+  padding: 7px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: background 0.15s ease;
+}
+
+.btn-print:hover {
+  background: #059669;
+}
+
+/* ------------------------------------------------------------------------------
+ * Resume Sheet Container (A4 Proportions)
+ * ------------------------------------------------------------------------------ */
+.resume-wrapper {
+  margin-top: 22px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.resume-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  background: var(--sheet-bg);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  padding: 12mm 16mm 12mm 16mm;
+  box-sizing: border-box;
+  position: relative;
+  border-radius: 2px;
+}
+
+/* ------------------------------------------------------------------------------
+ * Header Section (Generous, High-Impact)
+ * ------------------------------------------------------------------------------ */
+.resume-header {
+  text-align: center;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.resume-name {
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.resume-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--primary-light);
+  letter-spacing: 0.015em;
+  margin-bottom: 3px;
+}
+
+.resume-sub-keywords {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.resume-contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 7px 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.contact-separator {
+  color: var(--border-strong);
+  font-weight: bold;
+}
+
+.resume-contact-bar a {
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.resume-contact-bar a:hover {
+  color: var(--primary-light);
+  text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------------------
+ * Section Titles & Spacing
+ * ------------------------------------------------------------------------------ */
+.resume-section {
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  border-bottom: 1.5px solid var(--border-color);
+  padding-bottom: 2.5px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-text {
+  font-size: 0.88rem;
+  line-height: 1.48;
+  color: var(--text-dark);
+  text-align: justify;
+}
+
+/* ------------------------------------------------------------------------------
+ * Skills Matrix
+ * ------------------------------------------------------------------------------ */
+.skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5px;
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+  font-size: 0.86rem;
+  line-height: 1.42;
+  align-items: baseline;
+}
+
+.skill-category-name {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.skill-category-name::after {
+  content: " :";
+}
+
+.skill-items {
+  color: var(--text-dark);
+}
+
+/* ------------------------------------------------------------------------------
+ * Experience Block
+ * ------------------------------------------------------------------------------ */
+.experience-block {
+  margin-bottom: 3px;
+}
+
+.experience-company-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.company-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.company-period {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.role-title-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.89rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-top: 1.5px;
+  margin-bottom: 4px;
+}
+
+.company-location {
+  font-weight: 400;
+  color: var(--text-light);
+  font-size: 0.84rem;
+}
+
+.experience-bullets {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 3px;
+}
+
+.experience-bullets li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.86rem;
+  line-height: 1.44;
+  color: var(--text-dark);
+  margin-bottom: 3.5px;
+}
+
+.experience-bullets li::before {
+  content: "▪";
+  position: absolute;
+  left: 2px;
+  top: -1px;
+  color: var(--primary-light);
+  font-size: 0.86rem;
+}
+
+.bullet-strong {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* ------------------------------------------------------------------------------
+ * Education Section
+ * ------------------------------------------------------------------------------ */
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.education-item {
+  page-break-inside: avoid;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1px;
+}
+
+.item-title {
+  font-size: 0.89rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.item-badge-copa {
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 3px;
+  margin-left: 6px;
+  display: inline-block;
+  text-transform: uppercase;
+  border: 1px solid #bfdbfe;
+}
+
+.item-period {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-light);
+  white-space: nowrap;
+}
+
+.item-sub {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 1px;
+}
+
+.item-institution {
+  font-style: normal;
+  font-weight: 500;
+}
+
+.item-location {
+  font-size: 0.82rem;
+  color: var(--text-light);
+}
+
+.item-desc {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.38;
+}
+
+/* ------------------------------------------------------------------------------
+ * Projects
+ * ------------------------------------------------------------------------------ */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.project-item {
+  page-break-inside: avoid;
+  font-size: 0.86rem;
+  line-height: 1.42;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1.5px;
+}
+
+.project-title {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.project-tools {
+  font-size: 0.80rem;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.project-desc {
+  color: var(--text-muted);
+}
+
+/* ------------------------------------------------------------------------------
+ * Print Stylesheet (@media print)
+ * ------------------------------------------------------------------------------ */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 9mm 13mm 9mm 13mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12.8px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .screen-toolbar {
+    display: none !important;
+  }
+
+  .resume-wrapper {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  .resume-sheet {
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    min-height: auto !important;
+  }
+
+  .resume-name {
+    color: #1e3a8a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .resume-title {
+    color: #2563eb !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .section-title {
+    color: #1e3a8a !important;
+    border-bottom: 1.5px solid #cbd5e1 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .skill-category-name,
+  .company-name,
+  .bullet-strong {
+    color: #1e3a8a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .item-badge-copa {
+    background: #dbeafe !important;
+    color: #1e40af !important;
+    border: 1px solid #bfdbfe !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .experience-bullets li::before {
+    color: #2563eb !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .resume-section,
+  .experience-block,
+  .education-item,
+  .project-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  a {
+    text-decoration: none !important;
+    color: inherit !important;
+  }
+}

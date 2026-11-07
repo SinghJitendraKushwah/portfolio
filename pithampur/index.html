@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jitendra Kushwah — Professional 1-Page Resume for Computer, MIS, and IT Roles in Pithampur Industrial Belt (Force Motors, Shilpa Pharma, etc.)"
+    />
+    <title>Jitendra Kushwah - Professional Resume</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Top Interactive Toolbar (Excluded from PDF / Print) -->
+    <header class="screen-toolbar" role="banner">
+      <div class="toolbar-inner">
+        <div class="toolbar-title">
+          <span>💼 Target Profile:</span>
+          <span class="badge">1-Page ATS Resume</span>
+        </div>
+
+        <!-- Role Track Selector (Includes General IT as backup) -->
+        <nav class="track-selector" aria-label="Resume Profile Selector">
+          <button
+            type="button"
+            class="track-btn active"
+            data-track-target="mis"
+            aria-selected="true"
+          >
+            📊 MIS & Operations
+          </button>
+          <button
+            type="button"
+            class="track-btn"
+            data-track-target="it_support"
+            aria-selected="false"
+          >
+            💻 IT Support & Systems
+          </button>
+          <button
+            type="button"
+            class="track-btn"
+            data-track-target="general_it"
+            aria-selected="false"
+          >
+            ⚡ General IT (Backup)
+          </button>
+        </nav>
+
+        <!-- Print Action -->
+        <div class="toolbar-actions">
+          <button type="button" class="btn-print" id="printBtn" title="Save clean PDF or Print">
+            🖨️ Print / Save PDF
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Resume Document Sheet (Clean, High-Readability A4 Single Page) -->
+    <div class="resume-wrapper">
+      <main class="resume-sheet" id="resumeSheet">
+        <!-- HEADER -->
+        <header class="resume-header">
+          <h1 class="resume-name" id="resumeName">JITENDRA KUSHWAH</h1>
+          <p class="resume-title" id="resumeTitle">MIS Executive / Computer Operations Specialist</p>
+          <p class="resume-sub-keywords" id="resumeKeywords">
+            Advanced Excel • MIS Reporting • Data Management • ERP Data Entry • Computer Operations
+          </p>
+          <div class="resume-contact-bar" id="resumeContactBar">
+            <!-- Dynamically populated -->
+          </div>
+        </header>
+
+        <!-- PROFESSIONAL SUMMARY -->
+        <section class="resume-section" id="summarySection">
+          <h2 class="section-title">Professional Summary</h2>
+          <p class="summary-text" id="summaryContent">
+            <!-- Dynamically populated -->
+          </p>
+        </section>
+
+        <!-- KEY TECHNICAL & OPERATIONAL SKILLS -->
+        <section class="resume-section" id="skillsSection">
+          <h2 class="section-title">Technical & Operational Skills</h2>
+          <div class="skills-grid" id="skillsContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+        <!-- PROFESSIONAL EXPERIENCE -->
+        <section class="resume-section" id="experienceSection">
+          <h2 class="section-title">Professional Experience</h2>
+          <div id="experienceContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+        <!-- EDUCATIONAL QUALIFICATIONS -->
+        <section class="resume-section" id="educationSection">
+          <h2 class="section-title">Educational Qualifications</h2>
+          <div class="education-list" id="educationContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+        <!-- KEY PRACTICAL SYSTEMS & PROJECTS -->
+        <section class="resume-section" id="projectsSection" style="margin-bottom: 0;">
+          <h2 class="section-title">Key Projects & Practical Systems</h2>
+          <div class="projects-list" id="projectsContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/content.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
